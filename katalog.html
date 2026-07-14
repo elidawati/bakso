@@ -1,544 +1,654 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Katalog | LaundryKu</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Bootstrap 5 -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<title>Katalog | Mie Ayam Joko Mulyo</title>
 
-  <!-- Bootstrap Icons -->
-  <link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<!-- Bootstrap 4.6.2 -->
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
 
-  <style>
+<!-- Bootstrap Icons -->
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
-    body{
-      background:#f4f7fc;
-      font-family:'Segoe UI', sans-serif;
-    }
+<style>
 
-    /* NAVBAR */
-    .navbar{
-      backdrop-filter: blur(10px);
-    }
+body{
+    background:#fff8f0;
+    font-family:'Segoe UI',sans-serif;
+}
 
-    /* HERO */
-    .hero{
-      background:
-      linear-gradient(rgba(13,110,253,.8), rgba(13,110,253,.8)),
-      url('https://images.unsplash.com/photo-1582735689369-4fe89db7114c?q=80&w=1600');
-      background-size:cover;
-      background-position:center;
-      min-height:55vh;
-      display:flex;
-      align-items:center;
-      color:white;
-    }
+/* NAVBAR */
 
-    .hero h1{
-      font-weight:800;
-    }
+.navbar{
+    background:#ff8c00 !important;
+}
 
-    /* CARD */
-    .service-card{
-      border:none;
-      border-radius:25px;
-      overflow:hidden;
-      transition:0.4s;
-      background:white;
-      position:relative;
-    }
+.navbar-brand{
+    font-size:30px;
+    font-weight:bold;
+}
 
-    .service-card:hover{
-      transform:translateY(-12px);
-      box-shadow:0 20px 40px rgba(0,0,0,.15);
-    }
+.navbar .nav-link{
+    color:#fff !important;
+    font-weight:500;
+    margin-right:8px;
+}
 
-    .icon-box{
-      width:90px;
-      height:90px;
-      background:linear-gradient(135deg,#0d6efd,#4da3ff);
-      color:white;
-      display:flex;
-      justify-content:center;
-      align-items:center;
-      border-radius:50%;
-      margin:auto;
-      font-size:40px;
-      margin-top:20px;
-      box-shadow:0 10px 25px rgba(13,110,253,.3);
-    }
+.navbar .nav-link:hover{
+    color:#ffe6b3 !important;
+}
 
-    .price{
-      font-size:42px;
-      font-weight:bold;
-      color:#0d6efd;
-    }
+/* HERO */
 
-    .service-card ul{
-      list-style:none;
-      padding:0;
-    }
+.hero{
+    min-height:55vh;
+    background:
+    linear-gradient(rgba(255,140,0,.80),
+    rgba(255,140,0,.80)),
+    url("https://images.unsplash.com/photo-1555126634-323283e090fa?w=1600");
 
-    .service-card ul li{
-      margin-bottom:10px;
-      color:#6c757d;
-    }
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    color:white;
+}
 
-    .service-card ul li i{
-      color:#0d6efd;
-      margin-right:8px;
-    }
+.hero h1{
+    font-size:55px;
+    font-weight:bold;
+}
 
-    .popular{
-      border:3px solid #0d6efd;
-      transform:scale(1.03);
-    }
+.hero p{
+    font-size:22px;
+}
 
-    .badge-custom{
-      position:absolute;
-      top:15px;
-      right:15px;
-      background:#0d6efd;
-      color:white;
-      padding:8px 15px;
-      border-radius:30px;
-      font-size:14px;
-      font-weight:600;
-    }
+/* CARD */
 
-    /* CTA */
-    .cta{
-      background:linear-gradient(to right,#0d6efd,#4da3ff);
-      border-radius:30px;
-      color:white;
-    }
+.service-card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.3s;
+    position:relative;
+}
 
-    footer{
-      background:#0d6efd;
-    }
+.service-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
 
-  </style>
+.icon-box{
+    width:90px;
+    height:90px;
+    background:linear-gradient(135deg,#ff8c00,#ffb347);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:50%;
+    margin:20px auto;
+    font-size:40px;
+}
+
+.price{
+    font-size:40px;
+    color:#ff8c00;
+    font-weight:bold;
+}
+
+.service-card ul{
+    list-style:none;
+    padding:0;
+}
+
+.service-card ul li{
+    margin-bottom:10px;
+    color:#666;
+}
+
+.service-card ul li i{
+    color:#ff8c00;
+    margin-right:8px;
+}
+
+.popular{
+    border:3px solid #ff8c00;
+}
+
+.badge-custom{
+    position:absolute;
+    top:15px;
+    right:15px;
+    background:#ff8c00;
+    color:white;
+    padding:8px 15px;
+    border-radius:20px;
+    font-size:14px;
+    font-weight:bold;
+}
+
+.section-title{
+    color:#ff8c00;
+    font-weight:bold;
+}
+
+.cta{
+    background:linear-gradient(to right,#ff8c00,#ffb347);
+    color:white;
+    border-radius:25px;
+}
+
+footer{
+    background:#ff8c00;
+}
+
+</style>
+
 </head>
 
 <body>
 
 <!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow">
-  <div class="container">
 
-    <a class="navbar-brand fw-bold fs-3" href="beranda.html">
-      <i class="bi bi-droplet-half"></i> LaundryKu
-    </a>
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow">
 
-    <button class="navbar-toggler"
-    type="button"
-    data-bs-toggle="collapse"
-    data-bs-target="#navbarNav">
+<div class="container">
 
-      <span class="navbar-toggler-icon"></span>
+<a class="navbar-brand"
+href="beranda.html">
 
-    </button>
+🍜 Mie Ayam Joko Mulyo
 
-    <div class="collapse navbar-collapse" id="navbarNav">
+</a>
 
-      <ul class="navbar-nav ms-auto align-items-lg-center">
+<button class="navbar-toggler"
+type="button"
+data-toggle="collapse"
+data-target="#navbarNav">
 
-        <li class="nav-item">
-          <a class="nav-link" href="beranda.html">Beranda</a>
-        </li>
+<span class="navbar-toggler-icon"></span>
 
-        <li class="nav-item">
-          <a class="nav-link active fw-bold" href="katalog.html">
-            Katalog
-          </a>
-        </li>
+</button>
 
-        <li class="nav-item">
-          <a class="nav-link" href="about.html">About</a>
-        </li>
+<div class="collapse navbar-collapse"
+id="navbarNav">
 
-        <li class="nav-item">
-          <a class="nav-link" href="kontak.html">Kontak</a>
-        </li>
+<ul class="navbar-nav ml-auto">
 
-        <li class="nav-item">
-          <a class="nav-link" href="testimoni.html">Testimoni</a>
-        </li>
+<li class="nav-item">
+<a class="nav-link"
+href="beranda.html">
+Beranda
+</a>
+</li>
 
-        <li class="nav-item ms-lg-3">
-          <a class="btn btn-light px-4" href="login.html">
-            Login
-          </a>
-        </li>
+<li class="nav-item">
+<a class="nav-link active font-weight-bold"
+href="katalog.html">
+Menu
+</a>
+</li>
 
-        <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
-          <a class="btn btn-warning px-4" href="register.html">
-            Register
-          </a>
-        </li>
+<li class="nav-item">
+<a class="nav-link"
+href="about.html">
+Tentang
+</a>
+</li>
 
-      </ul>
+<li class="nav-item">
+<a class="nav-link"
+href="kontak.html">
+Kontak
+</a>
+</li>
 
-    </div>
-  </div>
+<li class="nav-item">
+<a class="nav-link"
+href="testimoni.html">
+Testimoni
+</a>
+</li>
+
+<li class="nav-item ml-lg-3">
+
+<a href="login.html"
+class="btn btn-light">
+
+Login
+
+</a>
+
+</li>
+
+<li class="nav-item ml-lg-2 mt-2 mt-lg-0">
+
+<a href="register.html"
+class="btn btn-warning">
+
+Register
+
+</a>
+
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
 </nav>
 
 <!-- HERO -->
+
 <section class="hero">
-  <div class="container text-center">
 
-    <h1 class="display-3">
-      Katalog Layanan Laundry
-    </h1>
+<div class="container text-center">
 
-    <p class="lead mt-3">
-      Nikmati layanan laundry modern, cepat, bersih dan profesional
-    </p>
+<h1>
 
-  </div>
-</section>
+Daftar Menu
+Mie Ayam Joko Mulyo
 
-<!-- KATALOG -->
-<section class="py-5">
+</h1>
 
-  <div class="container">
+<p class="lead mt-3">
 
-    <div class="text-center mb-5">
+Nikmati berbagai pilihan menu
+mie ayam dengan cita rasa khas,
+bahan segar,
+dan harga yang bersahabat.
 
-      <h2 class="fw-bold text-primary">
-        Pilih Layanan Terbaik
-      </h2>
+</p>
 
-      <p class="text-muted">
-        Kami menyediakan berbagai pilihan laundry premium
-      </p>
-
-    </div>
-
-    <div class="row g-4">
-
-      <!-- CARD 1 -->
-      <div class="col-lg-4 col-md-6">
-
-        <div class="card service-card h-100 shadow">
-
-          <div class="icon-box">
-            <i class="bi bi-bucket-fill"></i>
-          </div>
-
-          <div class="card-body text-center p-4">
-
-            <h3 class="fw-bold mt-3">
-              Cuci Kering
-            </h3>
-
-            <p class="text-muted">
-              Solusi hemat untuk pakaian sehari-hari Anda.
-            </p>
-
-            <div class="price">
-              5K
-            </div>
-
-            <p class="text-muted">
-              / Kg
-            </p>
-
-            <ul class="mt-4 text-start">
-
-              <li>
-                <i class="bi bi-check-circle-fill"></i>
-                Pencucian bersih & higienis
-              </li>
-
-              <li>
-                <i class="bi bi-check-circle-fill"></i>
-                Pewangi premium
-              </li>
-
-              <li>
-                <i class="bi bi-check-circle-fill"></i>
-                Proses cepat
-              </li>
-
-            </ul>
-
-            <button class="btn btn-primary w-100 mt-4 rounded-pill">
-              Pilih Paket
-            </button>
-
-          </div>
-
-        </div>
-
-      </div>
-
-      <!-- CARD 2 -->
-      <div class="col-lg-4 col-md-6">
-
-        <div class="card service-card popular h-100 shadow">
-
-          <div class="badge-custom">
-            Best Seller
-          </div>
-
-          <div class="icon-box">
-            <i class="bi bi-stars"></i>
-          </div>
-
-          <div class="card-body text-center p-4">
-
-            <h3 class="fw-bold mt-3">
-              Cuci + Setrika
-            </h3>
-
-            <p class="text-muted">
-              Pakaian bersih, harum dan rapi siap pakai.
-            </p>
-
-            <div class="price">
-              7K
-            </div>
-
-            <p class="text-muted">
-              / Kg
-            </p>
-
-            <ul class="mt-4 text-start">
-
-              <li>
-                <i class="bi bi-check-circle-fill"></i>
-                Setrika rapi profesional
-              </li>
-
-              <li>
-                <i class="bi bi-check-circle-fill"></i>
-                Lipatan eksklusif
-              </li>
-
-              <li>
-                <i class="bi bi-check-circle-fill"></i>
-                Pewangi tahan lama
-              </li>
-
-            </ul>
-
-            <button class="btn btn-primary w-100 mt-4 rounded-pill">
-              Pilih Paket
-            </button>
-
-          </div>
-
-        </div>
-
-      </div>
-
-      <!-- CARD 3 -->
-      <div class="col-lg-4 col-md-6">
-
-        <div class="card service-card h-100 shadow">
-
-          <div class="icon-box">
-            <i class="bi bi-lightning-charge-fill"></i>
-          </div>
-
-          <div class="card-body text-center p-4">
-
-            <h3 class="fw-bold mt-3">
-              Express
-            </h3>
-
-            <p class="text-muted">
-              Laundry super cepat untuk kebutuhan mendesak.
-            </p>
-
-            <div class="price">
-              15K
-            </div>
-
-            <p class="text-muted">
-              / Kg
-            </p>
-
-            <ul class="mt-4 text-start">
-
-              <li>
-                <i class="bi bi-check-circle-fill"></i>
-                Selesai dalam hitungan jam
-              </li>
-
-              <li>
-                <i class="bi bi-check-circle-fill"></i>
-                Prioritas pengerjaan
-              </li>
-
-              <li>
-                <i class="bi bi-check-circle-fill"></i>
-                Kualitas premium
-              </li>
-
-            </ul>
-
-            <button class="btn btn-primary w-100 mt-4 rounded-pill">
-              Pilih Paket
-            </button>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
+</div>
 
 </section>
 
-<!-- EXTRA SERVICES -->
+<!-- KATALOG MENU -->
+
 <section class="py-5">
 
-  <div class="container">
+<div class="container">
 
-    <div class="text-center mb-5">
+<div class="text-center mb-5">
 
-      <h2 class="fw-bold text-primary">
-        Layanan Tambahan
-      </h2>
+<h2 class="section-title">
+Menu Favorit
+</h2>
 
-    </div>
+<p class="text-muted">
+Pilih menu favorit Mie Ayam Joko Mulyo.
+</p>
 
-    <div class="row g-4">
+</div>
 
-      <div class="col-md-3">
+<div class="row">
 
-        <div class="card border-0 shadow text-center p-4 rounded-4 h-100">
+<!-- CARD 1 -->
 
-          <i class="bi bi-truck text-primary display-4"></i>
+<div class="col-lg-4 col-md-6 mb-4">
 
-          <h5 class="mt-3 fw-bold">
-            Antar Jemput
-          </h5>
+<div class="card service-card shadow h-100">
 
-          <p class="text-muted">
-            Gratis pickup dan delivery area tertentu.
-          </p>
+<div class="icon-box">
+<i class="bi bi-cup-hot-fill"></i>
+</div>
 
-        </div>
+<div class="card-body text-center">
 
-      </div>
+<h3 class="font-weight-bold">
+Mie Ayam Original
+</h3>
 
-      <div class="col-md-3">
+<p class="text-muted">
+Mie ayam dengan topping ayam berbumbu khas dan kuah gurih.
+</p>
 
-        <div class="card border-0 shadow text-center p-4 rounded-4 h-100">
+<div class="price">
+Rp15K
+</div>
 
-          <i class="bi bi-shield-check text-primary display-4"></i>
+<ul class="mt-4 text-left">
 
-          <h5 class="mt-3 fw-bold">
-            Aman & Higienis
-          </h5>
+<li>
+<i class="bi bi-check-circle-fill"></i>
+Ayam melimpah
+</li>
 
-          <p class="text-muted">
-            Proses pencucian terjamin kebersihannya.
-          </p>
+<li>
+<i class="bi bi-check-circle-fill"></i>
+Kuah gurih
+</li>
 
-        </div>
+<li>
+<i class="bi bi-check-circle-fill"></i>
+Porsi mengenyangkan
+</li>
 
-      </div>
+</ul>
 
-      <div class="col-md-3">
+<a href="kontak.html"
+class="btn btn-warning btn-block mt-4">
+Pesan Sekarang
+</a>
 
-        <div class="card border-0 shadow text-center p-4 rounded-4 h-100">
+</div>
 
-          <i class="bi bi-clock-history text-primary display-4"></i>
+</div>
 
-          <h5 class="mt-3 fw-bold">
-            Tepat Waktu
-          </h5>
+</div>
 
-          <p class="text-muted">
-            Laundry selesai sesuai estimasi.
-          </p>
+<!-- CARD 2 -->
 
-        </div>
+<div class="col-lg-4 col-md-6 mb-4">
 
-      </div>
+<div class="card service-card popular shadow h-100">
 
-      <div class="col-md-3">
+<div class="badge-custom">
+Best Seller
+</div>
 
-        <div class="card border-0 shadow text-center p-4 rounded-4 h-100">
+<div class="icon-box">
+<i class="bi bi-star-fill"></i>
+</div>
 
-          <i class="bi bi-heart-fill text-primary display-4"></i>
+<div class="card-body text-center">
 
-          <h5 class="mt-3 fw-bold">
-            Pelayanan Ramah
-          </h5>
+<h3 class="font-weight-bold">
+Mie Ayam Bakso
+</h3>
 
-          <p class="text-muted">
-            Customer service siap membantu Anda.
-          </p>
+<p class="text-muted">
+Perpaduan mie ayam lezat dengan bakso sapi kenyal.
+</p>
 
-        </div>
+<div class="price">
+Rp20K
+</div>
 
-      </div>
+<ul class="mt-4 text-left">
 
-    </div>
+<li>
+<i class="bi bi-check-circle-fill"></i>
+Bakso sapi
+</li>
 
-  </div>
+<li>
+<i class="bi bi-check-circle-fill"></i>
+Bumbu khas
+</li>
+
+<li>
+<i class="bi bi-check-circle-fill"></i>
+Kuah hangat
+</li>
+
+</ul>
+
+<a href="kontak.html"
+class="btn btn-warning btn-block mt-4">
+Pesan Sekarang
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- CARD 3 -->
+
+<div class="col-lg-4 col-md-6 mb-4">
+
+<div class="card service-card shadow h-100">
+
+<div class="icon-box">
+<i class="bi bi-emoji-heart-eyes-fill"></i>
+</div>
+
+<div class="card-body text-center">
+
+<h3 class="font-weight-bold">
+Mie Ayam Ceker
+</h3>
+
+<p class="text-muted">
+Mie ayam dengan tambahan ceker empuk berbumbu spesial.
+</p>
+
+<div class="price">
+Rp18K
+</div>
+
+<ul class="mt-4 text-left">
+
+<li>
+<i class="bi bi-check-circle-fill"></i>
+Ceker empuk
+</li>
+
+<li>
+<i class="bi bi-check-circle-fill"></i>
+Kuah gurih
+</li>
+
+<li>
+<i class="bi bi-check-circle-fill"></i>
+Bumbu khas
+</li>
+
+</ul>
+
+<a href="kontak.html"
+class="btn btn-warning btn-block mt-4">
+Pesan Sekarang
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MENU TAMBAHAN -->
+
+<section class="py-5">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="section-title">
+Menu Tambahan
+</h2>
+
+<p class="text-muted">
+Lengkapi hidangan Anda dengan minuman favorit.
+</p>
+
+</div>
+
+<div class="row">
+
+<div class="col-md-3 mb-4">
+
+<div class="card border-0 shadow text-center p-4 h-100">
+
+<i class="bi bi-cup-straw display-4 text-warning"></i>
+
+<h5 class="mt-3 font-weight-bold">
+Es Teh Manis
+</h5>
+
+<p class="text-muted">
+Segar dan cocok menemani mie ayam.
+</p>
+
+<h4 class="text-warning font-weight-bold">
+Rp5.000
+</h4>
+
+</div>
+
+</div>
+
+<div class="col-md-3 mb-4">
+
+<div class="card border-0 shadow text-center p-4 h-100">
+
+<i class="bi bi-cup-fill display-4 text-warning"></i>
+
+<h5 class="mt-3 font-weight-bold">
+Es Jeruk
+</h5>
+
+<p class="text-muted">
+Jeruk segar dengan rasa manis alami.
+</p>
+
+<h4 class="text-warning font-weight-bold">
+Rp6.000
+</h4>
+
+</div>
+
+</div>
+
+<div class="col-md-3 mb-4">
+
+<div class="card border-0 shadow text-center p-4 h-100">
+
+<i class="bi bi-egg-fried display-4 text-warning"></i>
+
+<h5 class="mt-3 font-weight-bold">
+Kerupuk
+</h5>
+
+<p class="text-muted">
+Pelengkap renyah yang menambah kenikmatan.
+</p>
+
+<h4 class="text-warning font-weight-bold">
+Rp3.000
+</h4>
+
+</div>
+
+</div>
+
+<div class="col-md-3 mb-4">
+
+<div class="card border-0 shadow text-center p-4 h-100">
+
+<i class="bi bi-cup-hot-fill display-4 text-warning"></i>
+
+<h5 class="mt-3 font-weight-bold">
+Teh Hangat
+</h5>
+
+<p class="text-muted">
+Minuman hangat yang pas dinikmati kapan saja.
+</p>
+
+<h4 class="text-warning font-weight-bold">
+Rp4.000
+</h4>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
 
 </section>
 
 <!-- CTA -->
+
 <section class="py-5">
 
-  <div class="container">
+<div class="container">
 
-    <div class="cta p-5 text-center shadow-lg">
+<div class="cta p-5 text-center shadow">
 
-      <h2 class="fw-bold">
-        Siap Membuat Pakaian Anda Bersih & Wangi?
-      </h2>
+<h2 class="font-weight-bold">
 
-      <p class="mt-3">
-        Gunakan layanan LaundryKu sekarang juga
-      </p>
+Siap Menikmati
+Mie Ayam Joko Mulyo?
 
-      <a href="kontak.html"
-      class="btn btn-light btn-lg px-5 mt-3 rounded-pill">
+</h2>
 
-        Hubungi Kami
+<p class="mt-3">
 
-      </a>
+Datang bersama keluarga atau teman dan nikmati
+mie ayam dengan cita rasa khas serta harga
+yang terjangkau.
 
-    </div>
+</p>
 
-  </div>
+<a href="kontak.html"
+class="btn btn-light btn-lg px-5 mt-3">
+
+Pesan Sekarang
+
+</a>
+
+</div>
+
+</div>
 
 </section>
 
 <!-- FOOTER -->
-<footer class="text-white text-center py-4 mt-5">
 
-  <div class="container">
+<footer class="text-white text-center py-4">
 
-    <h5 class="fw-bold">
-      LaundryKu
-    </h5>
+<div class="container">
 
-    <p class="mb-0">
-      © 2026 LaundryKu - Modern Laundry Service
-    </p>
+<h4 class="font-weight-bold">
 
-  </div>
+🍜 Mie Ayam Joko Mulyo
+
+</h4>
+
+<p>
+
+Jl. Joko Mulyo No.10<br>
+Buka Setiap Hari 08.00 - 21.00 WIB
+
+</p>
+
+<p class="mb-0">
+
+© 2026 Mie Ayam Joko Mulyo.
+All Rights Reserved.
+
+</p>
+
+</div>
 
 </footer>
 
-<!-- Bootstrap JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Bootstrap JS 4.6.2 -->
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
